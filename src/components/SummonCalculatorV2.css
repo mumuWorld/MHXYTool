@@ -1,0 +1,166 @@
+.summon-calculator-v2 {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.calculator-panel {
+  background: #fcf3eb;
+  border: 1px solid #ffce8d;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* 表格样式 */
+.calc-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+.calc-table td {
+  padding: 5px 8px;
+  vertical-align: middle;
+}
+
+.calc-table .label {
+  text-align: right;
+  color: #b96e10;
+  font-size: 14px;
+  white-space: nowrap;
+  padding-right: 10px;
+}
+
+.calc-table h3 {
+  color: #7e4a08;
+  font-size: 16px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* 输入框样式 - 橙色背景（可编辑） */
+.input-orange :global(.ant-input-number) {
+  background-color: #fffbdd !important;
+  border: 1px solid #ecd2ba !important;
+}
+
+.input-orange :global(.ant-input-number-input) {
+  background-color: #fffbdd !important;
+  color: #333 !important;
+}
+
+.input-orange:global(.ant-input-number) {
+  background-color: #fffbdd !important;
+  border: 1px solid #ecd2ba !important;
+}
+
+.input-orange:global(.ant-input-number-input) {
+  background-color: #fffbdd !important;
+}
+
+/* 输入框样式 - 白色背景（只读/锁定） */
+.input-white :global(.ant-input-number) {
+  background-color: #eee !important;
+  border: 1px solid #ddd !important;
+}
+
+.input-white :global(.ant-input-number-input) {
+  background-color: #eee !important;
+  color: #666 !important;
+}
+
+.input-white:global(.ant-input-number) {
+  background-color: #eee !important;
+  border: 1px solid #ddd !important;
+}
+
+.input-white:global(.ant-input-number-input) {
+  background-color: #eee !important;
+  color: #666 !important;
+}
+
+/* 禁用状态的输入框 */
+:global(.ant-input-number-disabled) {
+  background-color: #eee !important;
+  border-color: #ddd !important;
+  cursor: not-allowed;
+}
+
+:global(.ant-input-number-disabled .ant-input-number-input) {
+  background-color: #eee !important;
+  color: #666 !important;
+  cursor: not-allowed;
+}
+
+/* 按钮样式 */
+.btn-small {
+  min-width: 30px;
+  height: 26px;
+  padding: 0 8px;
+  font-size: 14px;
+  background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+  border: 1px solid #bbb;
+  border-radius: 3px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn-small:hover {
+  background: linear-gradient(to bottom, #fff, #f0f0f0);
+}
+
+.btn-small:active {
+  background: linear-gradient(to bottom, #e0e0e0, #d0d0d0);
+}
+
+.btn-confirm {
+  width: 61px;
+  height: 26px;
+  background-color: #e67e22;
+  color: #fff3b2;
+  border: none;
+  border-radius: 3px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-confirm:hover {
+  background-color: #d35400;
+}
+
+.btn-calculate {
+  min-width: 80px;
+  height: 32px;
+  background-color: #e67e22;
+  color: #fff3b2;
+  border: none;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-calculate:hover {
+  background-color: #d35400;
+}
+
+/* Ant Design Select 样式覆盖 */
+:global(.ant-select-selector) {
+  background-color: #fffbdd !important;
+  border: 1px solid #ecd2ba !important;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .calculator-panel {
+    padding: 10px;
+  }
+
+  .calc-table td {
+    padding: 3px 5px;
+    font-size: 12px;
+  }
+
+  .calc-table .label {
+    font-size: 12px;
+  }
+}

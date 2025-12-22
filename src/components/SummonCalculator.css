@@ -1,0 +1,51 @@
+.summon-calculator {
+  padding: 0;
+}
+
+.summon-calculator h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.summon-calculator .description {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.attribute-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.result-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-height: 400px;
+}
+
+.empty-result {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.empty-result p {
+  font-size: 16px;
+}
+
+.help-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.help-list li {
+  margin-bottom: 8px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* 响应式设计 */
+@media (max-width: 992px) {
+  .result-card {
+    margin-top: 16px;
+  }
+}

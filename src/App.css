@@ -1,0 +1,63 @@
+/* 应用主样式 */
+
+.app-logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 24px;
+}
+
+/* 欢迎页样式 */
+.welcome-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.welcome-container h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: #1890ff;
+}
+
+.welcome-container > p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.feature-list {
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #f0f2f5;
+  border-radius: 8px;
+}
+
+.feature-list h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.feature-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-list li {
+  font-size: 16px;
+  padding: 8px 0;
+  color: #666;
+}
+
+/* 工具容器样式 */
+.tool-container {
+  padding: 20px;
+}
+
+.tool-container h2 {
+  font-size: 24px;
+  margin-bottom: 24px;
+  color: #333;
+}
